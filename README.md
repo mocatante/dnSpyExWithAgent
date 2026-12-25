@@ -1,5 +1,7 @@
 # dnSpyExWithAgent
 
+[注意] 此文档即整个项目扩展部分全是ai生成的. 我没有看过里面的代码. agent只是简单实现, 用起来消耗token很快, 未来也许会优化
+
 基于 [dnSpyEx](https://github.com/dnSpyEx/dnSpy) 的增强版 .NET 反编译 / 程序集编辑工具，内置一个可调用大模型的 Agent 面板（`View → Agent`，快捷键 `Ctrl+Alt+A`）。
 
 Agent 通过本地回环 JSON-RPC 桥接 dnSpy 的反编译与编辑 API，由内嵌 Python 进程调用 OpenAI 兼容的 Chat Completions 接口（默认 DeepSeek），可搜索类型/成员/字符串、反编译 C#/IL、修改方法或类、打 IL 补丁，并在修改前自动备份、修改后编译校验。
