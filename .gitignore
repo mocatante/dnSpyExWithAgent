@@ -7,3 +7,12 @@ _ReSharper*/
 *_wpftmp.csproj
 launchSettings.json
 .idea/
+
+# dnSpyExWithAgent: secrets / runtime state (never commit)
+/agent/.env
+/agent/bridge.json
+/agent/backups/
+/agent/runtime/
+__pycache__/
+*.pyc
+/dist/
