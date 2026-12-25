@@ -156,7 +156,7 @@ namespace dnSpy.AsmEditor.Compiler {
 			vm.Dispose();
 		}
 
-		EditClassCommand(Lazy<IAddUpdatedNodesHelperProvider> addUpdatedNodesHelperProvider, ModuleDocumentNode modNode, ModuleImporter importer)
+		internal EditClassCommand(Lazy<IAddUpdatedNodesHelperProvider> addUpdatedNodesHelperProvider, ModuleDocumentNode modNode, ModuleImporter importer)
 			: base(addUpdatedNodesHelperProvider, modNode, importer) {
 		}
 

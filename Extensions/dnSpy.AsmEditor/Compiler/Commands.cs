@@ -152,7 +152,7 @@ namespace dnSpy.AsmEditor.Compiler {
 			}
 		}
 
-		EditMethodBodyCodeCommand(Lazy<IAddUpdatedNodesHelperProvider> addUpdatedNodesHelperProvider, ModuleDocumentNode modNode, ModuleImporter importer)
+		internal EditMethodBodyCodeCommand(Lazy<IAddUpdatedNodesHelperProvider> addUpdatedNodesHelperProvider, ModuleDocumentNode modNode, ModuleImporter importer)
 			: base(addUpdatedNodesHelperProvider, modNode, importer) {
 		}
 
